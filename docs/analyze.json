@@ -1,0 +1,15 @@
+{
+  "mode": "lite",
+  "result": {
+    "revenues": [
+      5420000.0
+    ],
+    "profits": [
+      210000.0
+    ],
+    "eps": [
+      0.12
+    ],
+    "tone": "positive"
+  }
+}
